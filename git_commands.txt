@@ -18,3 +18,6 @@ git branch -m new-name "Aman"
   git add .
   git add -A
   git add -p 
+  git commit 
+  git commit -m "Message"
+  git commit -am "Updated Login"

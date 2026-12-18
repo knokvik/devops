@@ -15,9 +15,19 @@ git branch -m new-name "Aman"
   git init
   git status
   git rev-parse --show-toplevel
-  git add .
-  git add -A
-  git add -p 
+  git add . #stage all the changes in the directory
+  git add -A #stage all the changes in the repository
+  git add -p #choose changes interactively
   git commit 
   git commit -m "Message"
   git commit -am "Updated Login"
+  git branch # list all the local branches
+  git branch feature # create a new branch without switching it
+  git switch main #switch branch
+  git switch -c feature-login #changing and switching the branch
+  git checkout main    #older switching syntax 
+  git checkout -b -feature-register #older create-and-switch-syntax
+  git branch feature
+  git commit --amend
+  git branch -d "branch name" # to delete the branch
+  git tag v1.0 # a label or bookmark for specific commit 
